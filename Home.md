@@ -14,6 +14,9 @@ MultiPlex.studio is organizing team(s) to compete in the event in an advisory ca
 ## Slack
 [http://slack.spark2022.development.exchange](http://slack.spark2022.development.exchange): Clicking this link will open up the Slack client for this project.
 
+## Teams Meeting
+[http://meeting.teams.spark2022.development.exchange](http://meeting.teams.development.exchange): Opens a standing teams meeting for this project, currently everyone has the ability to join and present. If there is a disruptive member please text Jason Lind @  +1 414.788.2820
+
 ## Miro
 [http://miro.spark2022.development.exchange](http://miro.spark2022.development.exchange): [Miro](http://miro.com) is a fully featured white boarding application for organizing our thoughts. Clicking this link will redirect you directly to the board for this project. The board is public and requires no registration to edit. This may change if we have problems with bad network actors.
 
